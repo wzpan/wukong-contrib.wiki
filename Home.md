@@ -18,7 +18,6 @@ Welcome to the wukong-contrib wiki!
 - [WebServer](WebServer) 启动 HTTP 服务器插件
 - [Halt](Halt) 关闭操作系统插件（root用户）
 - [WOL](WOL) 通过WOL(Wake On Lan)实现语音开机
-- [Dictionary](Dictionary) 成语词典插件
 - [YouDaoFanYi](YouDaoFanYi) 有道翻译插件
 
 ## 智能家居类
