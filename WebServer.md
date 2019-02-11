@@ -19,20 +19,3 @@ webserver:
     webport: 8080
 ```
 
-## 优化操作
-
-可以在临时目录中放置主页文件index.html快速查看微信二维码
-
-index.html  文件示例
-
-```
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Raspberry Pi</title>
-</head>
-<body>
-  <img id='qrcode' style="width:100%" src='./wxqr.png' />
-</body>
-</html>
-```
