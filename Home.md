@@ -25,5 +25,4 @@ Welcome to the wukong-contrib wiki!
 - [Hass](hass) HomeAssistant 插件
 - [ControMqtt](ControlMqtt) 通过Mqtt协议与其他开发板通讯
 - [RaspberryPiStatus](RaspberryPiStatus) 简单的树莓派状态查询插件
-- [DHT11](dht11) DHT11插件
 - [Lamp](lamp) 台灯控制插件
